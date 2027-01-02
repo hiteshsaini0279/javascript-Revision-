@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project Hub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #080d1b;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 950px;
+            text-align: center;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 8px 18px;
+            border: 1px solid #334155;
+            border-radius: 30px;
+            color: #38bdf8;
+            font-size: 12px;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin-bottom: 15px;
+        }
+
+        h1 span {
+            color: #38bdf8;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            font-size: 16px;
+            margin-bottom: 55px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            text-decoration: none;
+            color: white;
+            background: linear-gradient(145deg, #17243b, #101827);
+            border: 1px solid #263750;
+            border-radius: 18px;
+            padding: 35px 25px;
+            text-align: left;
+            transition: 0.35s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            border-color: #38bdf8;
+            box-shadow: 0 15px 40px rgba(56, 189, 248, 0.15);
+        }
+
+        .number {
+            color: #38bdf8;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 22px;
+        }
+
+        .project-card h2 {
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        .arrow {
+            position: absolute;
+            right: 25px;
+            bottom: 30px;
+            font-size: 25px;
+            color: #38bdf8;
+            transition: 0.3s;
+        }
+
+        .project-card:hover .arrow {
+            transform: translateX(7px);
+        }
+
+        footer {
+            margin-top: 50px;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .projects {
+                grid-template-columns: 1fr;
+            }
+
+            .project-card {
+                padding: 28px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="tag">MY PERSONAL WORKSPACE</div>
+
+        <h1>PROJECT <span>HUB.</span></h1>
+
+        <p class="subtitle">
+            Welcome to my workspace. Select a project to explore.
+        </p>
+
+        <div class="projects">
+
+            <a href="../PROJECTS/PROJECT_1/index.html"
+               target="_blank" class="project-card">
+
+                <div class="number">PROJECT 01</div>
+                <h2>PROJECT_1</h2>
+                <p>Click to open your first project.</p>
+                <span class="arrow">↗</span>
+
+            </a>
+
+            <a href="../PROJECTS/PROJECT_2/index.html"
+               target="_blank" class="project-card">
+
+                <div class="number">PROJECT 02</div>
+                <h2>PROJECT_2</h2>
+                <p>Click to open your second project.</p>
+                <span class="arrow">↗</span>
+
+            </a>
+
+            <a href="../PROJECTS/PROJECT_3/index.html"
+               target="_blank" class="project-card">
+
+                <div class="number">PROJECT 03</div>
+                <h2>PROJECT_3</h2>
+                <p>Click to open your third project.</p>
+                <span class="arrow">↗</span>
+
+            </a>
+
+            <a href="../PROJECTS/PROJECT_4/index.html"
+               target="_blank" class="project-card">
+
+                <div class="number">PROJECT 04</div>
+                <h2>PROJECT_4</h2>
+                <p>Click to open your fourth project.</p>
+                <span class="arrow">↗</span>
+
+            </a>
+
+        </div>
+
+        <footer>
+            © 2027 | MY PROJECT HUB | BUILT WITH HTML & CSS
+        </footer>
+
+    </div>
+
+</body>
+</html>
