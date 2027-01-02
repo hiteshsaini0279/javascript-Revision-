@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <div class="logo">🎯</div>
+            <h1>NUMBER <span>GUESSING</span></h1>
+            <p class="subtitle">Can you guess the secret number?</p>
+        </header>
+
+        <div class="game-content">
+
+            <div class="game-info">
+                <p>I'm thinking of a number between</p>
+                <h2>01 - 100</h2>
+                <p>You have <strong>10 attempts</strong> to find it!</p>
+            </div>
+
+            <div class="guess-section">
+
+                <label for="guessField">Enter Your Guess</label>
+
+                <input
+                    type="number"
+                    id="guessField"
+                    class="guess-input"
+                    placeholder="Enter a number..."
+                    min="1"
+                    max="100"
+                >
+
+                <button id="submitGuess" class="submit-btn">
+                    SUBMIT GUESS <span>→</span>
+                </button>
+
+                <p id="feedback" class="feedback">
+                    Best of luck! Make your first guess.
+                </p>
+
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <span class="stat-icon">📋</span>
+                    <p>Previous Guesses</p>
+                    <h3 id="previous-guesses">-</h3>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">❤️</span>
+                    <p>Attempts Remaining</p>
+                    <h3 id="remaining">10</h3>
+                </div>
+
+            </div>
+
+            <div class="result" id="result">
+                <!-- Game result will appear here -->
+            </div>
+
+        </div>
+
+        <footer>
+            <p>© 2027 NUMBER GUESSING GAME</p>
+        </footer>
+
+    </div>
+<script src="app.js"></script>
+</body>
+</html>
